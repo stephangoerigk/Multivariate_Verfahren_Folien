@@ -1535,8 +1535,8 @@ ggplot(data, aes(x = Therapiestunden, y = Symptomschwere)) +
   # geom_segment(aes(x = 0, xend = max(data$Therapiestunden), y = fixef(model)["(Intercept)"] + as.data.frame(VarCorr(model))$sdcor[1], yend = fixef(model)["(Intercept)"] + as.data.frame(VarCorr(model))$sdcor[1] + fixef(model)["Therapiestunden"] * max(data$Therapiestunden)), colour = "black", linetype = "dashed") +
   geom_segment(aes(x = 0, xend = 1, y = fixef(model)["(Intercept)"], yend = fixef(model)["(Intercept)"]), colour = "black", linetype = "dotted") +
   geom_segment(aes(x = 1, xend = 1, y = fixef(model)["(Intercept)"], yend = fixef(model)["(Intercept)"] + fixef(model)["Therapiestunden"]), colour = "black", linetype = "dotted") +
-  annotate("text", x = -0.5, y = fixef(model)["(Intercept)"] + 0.2, label = expression(gamma["00"] * "=3.05"), parse = TRUE, size = 7) +
-  annotate("text", x = 1.9, y = fixef(model)["(Intercept)"] + 0.3, label = expression(gamma["10"] * "=-0.26"), parse = TRUE, size = 7) +
+  annotate("text", x = -0.5, y = fixef(model)["(Intercept)"] + 0.2, label = expression(gamma["00"] * "=2.85"), parse = TRUE, size = 7) +
+  annotate("text", x = 1.9, y = fixef(model)["(Intercept)"] + 0.3, label = expression(gamma["10"] * "=-0.25"), parse = TRUE, size = 7) +
   labs(x = "Therapiestunden pro Woche",
        y = "Symptomschwere",
        colour = "") +
